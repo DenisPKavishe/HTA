@@ -62,7 +62,7 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-20 text-center px-4 max-w-4xl">
         {/* Smaller Badge */}
-        <div className="inline-block mb-6">
+        <div className="inline-block mt-20 mb-4">
           <div className="bg-sky-400 border border-sky-700 rounded-full px-4 py-1.5 ml-0 shadow-lg">
             <span className="text-white font-semibold text-xs sm:text-sm md:text-base tracking-wide">
               HedescoToursAgency
