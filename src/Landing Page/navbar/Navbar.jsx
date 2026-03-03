@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { useState } from "react";
 
 const navLinks = [
@@ -18,7 +19,7 @@ export default function Navbar() {
         <div className="flex justify-between h-20 items-center">
 
           {/* Logo - Using logo.svg from public with sky-400 coloring */}
-          <a href="/" >
+          <Link to="/" >
           <div className="flex items-center gap-2 group">
             
               <img 
@@ -30,7 +31,7 @@ export default function Navbar() {
                 HedescoTours
               </span>
           </div>
-          </a>
+          </Link>
 
           {/* Desktop Nav Links */}
           <div className="hidden md:flex items-center gap-8">

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 const safaris = [
   {
     image:
@@ -77,13 +78,13 @@ export default function SafariPackages() {
             </span>
             <h2 className="text-4xl font-bold mt-2">Safari Packages</h2>
           </div>
-          <a
-            href="/packages"
+          <Link
+            to="/packages"
             className="text-sky-400 font-bold flex items-center gap-1 hover:underline"
           >
             View all safaris{" "}
             <span className="material-symbols-outlined">chevron_right</span>
-          </a>
+          </Link>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
