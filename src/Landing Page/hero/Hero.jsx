@@ -81,9 +81,11 @@ export default function Hero() {
             Book Your Adventure{" "}
             <span className="material-symbols-outlined text-lg">arrow_forward</span>
           </button>
+          <a href="/packages">
           <button className="bg-white/10 backdrop-blur-md text-white border border-white/20 px-6 py-3 md:px-8 md:py-4 rounded-xl font-bold text-base md:text-lg hover:bg-white/20 transition-all">
             View Packages
           </button>
+          </a>
         </div>
       </div>
 

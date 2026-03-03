@@ -78,7 +78,7 @@ export default function SafariPackages() {
             <h2 className="text-4xl font-bold mt-2">Safari Packages</h2>
           </div>
           <a
-            href="#"
+            href="/packages"
             className="text-sky-400 font-bold flex items-center gap-1 hover:underline"
           >
             View all safaris{" "}

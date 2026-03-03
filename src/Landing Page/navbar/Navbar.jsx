@@ -1,90 +1,8 @@
-// import { useState } from "react";
-
-// const navLinks = [
-//   { label: "Safari", href: "#safari" },
-//   { label: "Hiking", href: "#hiking" },
-//   { label: "Zanzibar", href: "#zanzibar" },
-//   { label: "Stays", href: "#accommodation" },
-//   { label: "Tips", href: "#blog" },
-// ];
-
-// export default function Navbar() {
-//   const [menuOpen, setMenuOpen] = useState(false);
-
-//   return (
-//     <nav className="fixed top-0 w-full z-50 glass-nav border-b border-slate-200 dark:border-slate-800">
-//       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//         <div className="flex justify-between h-20 items-center">
-
-//           {/* Logo */}
-//           <div className="flex items-center gap-2">
-//             <div className="bg-primary p-1.5 rounded-lg">
-//               <img src="../../logo.svg" alt="" />
-//             </div>
-//             <span className="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-//               JamboTours
-//             </span>
-//           </div>
-
-//           {/* Desktop Nav Links */}
-//           <div className="hidden md:flex items-center gap-8">
-//             {navLinks.map(({ label, href }) => (
-//               <a
-//                 key={label}
-//                 href={href}
-//                 className="text-sm font-semibold hover:text-primary transition-colors"
-//               >
-//                 {label}
-//               </a>
-//             ))}
-//           </div>
-
-//           {/* Right: Book Now + Hamburger */}
-//           <div className="flex items-center gap-3">
-//             <button className="bg-primary text-slate-900 px-6 py-2.5 rounded-full font-bold text-sm hover:opacity-90 transition-all">
-//               Book Now
-//             </button>
-
-//             {/* Hamburger — mobile only */}
-//             <button
-//               className="md:hidden flex flex-col justify-center items-center w-10 h-10 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors gap-1.5"
-//               onClick={() => setMenuOpen((prev) => !prev)}
-//               aria-label="Toggle menu"
-//             >
-//               <span className={`block h-0.5 w-5 bg-slate-900 dark:bg-white rounded transition-all duration-300 ${menuOpen ? "rotate-45 translate-y-2" : ""}`} />
-//               <span className={`block h-0.5 w-5 bg-slate-900 dark:bg-white rounded transition-all duration-300 ${menuOpen ? "opacity-0" : ""}`} />
-//               <span className={`block h-0.5 w-5 bg-slate-900 dark:bg-white rounded transition-all duration-300 ${menuOpen ? "-rotate-45 -translate-y-2" : ""}`} />
-//             </button>
-//           </div>
-
-//         </div>
-//       </div>
-
-//       {/* Mobile Dropdown */}
-//       <div className={`md:hidden overflow-hidden transition-all duration-300 ease-in-out ${menuOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"} bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800`}>
-//         <div className="flex flex-col px-4 py-4 gap-1">
-//           {navLinks.map(({ label, href }) => (
-//             <a
-//               key={label}
-//               href={href}
-//               onClick={() => setMenuOpen(false)}
-//               className="text-sm font-semibold py-3 px-4 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-primary transition-colors"
-//             >
-//               {label}
-//             </a>
-//           ))}
-//         </div>
-//       </div>
-//     </nav>
-//   );
-// }
-
-
-
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { useState } from "react";
 
 const navLinks = [
-  { label: "Safari", href: "#safari" },
+  { label: "Packages", href: "/packages" },
   { label: "Hiking", href: "#hiking" },
   { label: "Zanzibar", href: "#zanzibar" },
   { label: "Stays", href: "#accommodation" },
@@ -100,6 +18,7 @@ export default function Navbar() {
         <div className="flex justify-between h-20 items-center">
 
           {/* Logo - Using logo.svg from public with sky-400 coloring */}
+          <a href="/" >
           <div className="flex items-center gap-2 group">
             
               <img 
@@ -111,6 +30,7 @@ export default function Navbar() {
                 HedescoTours
               </span>
           </div>
+          </a>
 
           {/* Desktop Nav Links */}
           <div className="hidden md:flex items-center gap-8">

@@ -27,10 +27,10 @@ const Footer = () => {
   return (
     <footer className="bg-slate-900 text-white py-16 px-4">
       <div className="max-w-7xl mx-auto">
-        {/* Main Footer Content with Map */}
-        <div className="grid lg:grid-cols-5 gap-12">
+        {/* Main Footer Content with Responsive Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8 lg:gap-12">
           {/* Brand Column */}
-          <div className="lg:col-span-1">
+          <div className="col-span-1 md:col-span-2 lg:col-span-1">
             <h2 className="text-3xl font-bold text-sky-400 mb-4">HedescoToursAgency</h2>
             <p className="text-gray-300 text-sm leading-relaxed">
               Sustainable, luxury, and authentic Tanzanian safari experiences. We take you closer to nature than ever before.
@@ -38,14 +38,14 @@ const Footer = () => {
           </div>
 
           {/* Quick Links Column */}
-          <div className="lg:col-span-1">
+          <div className="col-span-1">
             <h3 className="text-lg font-semibold mb-4 text-sky-400">Quick Links</h3>
             <ul className="space-y-2">
               {quickLinks.map((link, index) => (
                 <li key={index}>
                   <a 
                     href={link.href}
-                    className="text-gray-300 hover:text-sky-400 transition-colors text-sm"
+                    className="text-gray-300 hover:text-sky-400 transition-colors text-sm inline-block py-1"
                   >
                     {link.name}
                   </a>
@@ -55,17 +55,22 @@ const Footer = () => {
           </div>
 
           {/* Contact Column */}
-          <div className="lg:col-span-1">
+          <div className="col-span-1">
             <h3 className="text-lg font-semibold mb-4 text-sky-400">Contact</h3>
-            <address className="not-italic text-gray-300 text-sm space-y-2">
-              <p>Arusha, Tanzania, East Africa</p>
-              <p>
+            <address className="not-italic text-gray-300 text-sm space-y-3">
+              <p className="flex items-start gap-2">
+                <span className="text-sky-400 mt-0.5"></span>
+                <span>Arusha, Tanzania, East Africa</span>
+              </p>
+              <p className="flex items-center gap-2">
+                <span className="text-sky-400"></span>
                 <a href="tel:+255746965913" className="hover:text-sky-400 transition-colors">
                   +255 746 965 913
                 </a>
               </p>
-              <p>
-                <a href="mailto:zooperk2g@gmail.com" className="hover:text-sky-400 transition-colors">
+              <p className="flex items-center gap-2">
+                <span className="text-sky-400"></span>
+                <a href="mailto:zooperk2g@gmail.com" className="hover:text-sky-400 transition-colors break-all">
                   zooperk2g@gmail.com
                 </a>
               </p>
@@ -73,18 +78,18 @@ const Footer = () => {
           </div>
 
           {/* Social Column */}
-          <div className="lg:col-span-1">
+          <div className="col-span-1">
             <h3 className="text-lg font-semibold mb-4 text-sky-400">Follow Our Journey</h3>
             <ul className="space-y-3">
               {socialLinks.map((social, index) => (
                 <li key={index}>
                   <a 
                     href={social.href}
-                    className="flex items-center gap-3 text-gray-300 hover:text-sky-400 transition-colors text-sm group"
+                    className="flex items-center gap-3 text-gray-300 hover:text-sky-400 transition-colors text-sm group w-fit"
                   >
-                    <span className="text-xl">{social.icon}</span>
+                    <span className="text-lg">{social.icon}</span>
                     <span>{social.name}</span>
-                    <span className="opacity-0 group-hover:opacity-100 transition-opacity ml-auto">→</span>
+                    <span className="opacity-0 group-hover:opacity-100 transition-opacity ml-2">→</span>
                   </a>
                 </li>
               ))}
@@ -92,11 +97,11 @@ const Footer = () => {
           </div>
 
           {/* Map Column */}
-          <div className="lg:col-span-1">
+          <div className="col-span-1 md:col-span-2 lg:col-span-1">
             <h3 className="text-lg font-semibold mb-4 text-sky-400">Find Us</h3>
             <div className="bg-gray-800 rounded-lg overflow-hidden h-48 w-full shadow-lg">
               <iframe
-                title="JamboTours Location in Arusha, Tanzania"
+                title="HedescoToursAgency Location in Arusha, Tanzania"
                 src={mapEmbedUrl}
                 className="w-full h-full border-0"
                 allowFullScreen=""
@@ -104,21 +109,23 @@ const Footer = () => {
                 referrerPolicy="no-referrer-when-downgrade"
               />
             </div>
-            <div className="flex items-center gap-2 mt-2">
-              <span className="text-sky-400 text-xs"></span>
-              <p className="text-gray-400 text-xs">
-                Arusha, Tanzania
-              </p>
+            <div className="flex items-center justify-between mt-3">
+              <div className="flex items-center gap-2">
+                <span className="text-sky-400 text-xs"></span>
+                <p className="text-gray-400 text-xs">
+                  Arusha, Tanzania
+                </p>
+              </div>
+              <a 
+                href="https://maps.google.com/?q=Arusha,Tanzania" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-sky-400 text-xs hover:text-sky-300 transition-colors inline-flex items-center gap-1"
+              >
+                Get directions 
+                <span className="text-xs">↗</span>
+              </a>
             </div>
-            <a 
-              href="https://maps.google.com/?q=Arusha,Tanzania" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="text-sky-400 text-xs hover:text-sky-300 transition-colors inline-flex items-center gap-1 mt-1"
-            >
-              Get directions 
-              <span className="text-xs">↗</span>
-            </a>
           </div>
         </div>
 
@@ -126,22 +133,22 @@ const Footer = () => {
         <div className="border-t border-gray-800 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             {/* Copyright */}
-            <p className="text-gray-400 text-sm order-2 md:order-1">
+            <p className="text-gray-400 text-sm order-2 md:order-1 text-center md:text-left">
               &copy; {currentYear} HedescoToursAgency. All rights reserved.
             </p>
             
             {/* Legal Links */}
-            <div className="flex items-center gap-6 order-1 md:order-2">
+            <div className="flex flex-wrap items-center justify-center gap-4 md:gap-6 order-1 md:order-2">
               {legalLinks.map((link, index) => (
                 <React.Fragment key={link.name}>
                   <a 
                     href={link.href}
-                    className="text-gray-400 hover:text-sky-400 transition-colors text-sm"
+                    className="text-gray-400 hover:text-sky-400 transition-colors text-sm whitespace-nowrap"
                   >
                     {link.name}
                   </a>
                   {index < legalLinks.length - 1 && (
-                    <span className="text-gray-600 text-sm">•</span>
+                    <span className="text-gray-600 text-sm hidden md:inline">•</span>
                   )}
                 </React.Fragment>
               ))}
