@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 
 export default function TermsHero() {
   return (
-    <div className="relative h-[400px] w-full flex items-center justify-center overflow-hidden">
+    <div className="relative h-[400px] w-full flex items-center justify-center overflow-hidden " id='hero'>
       <div 
         className="absolute inset-0 bg-cover bg-center"
         style={{

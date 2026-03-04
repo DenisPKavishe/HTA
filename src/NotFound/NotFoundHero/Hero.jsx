@@ -11,7 +11,7 @@ export default function NotFoundHero() {
           404
         </div>
         <div className="absolute inset-0 flex items-center justify-center">
-          <div className="w-48 h-48 md:w-64 md:h-64 rounded-full border-4 border-dashed border-primary/40 flex items-center justify-center p-4">
+          <div className="w-48 h-48 md:w-64 md:h-64 rounded-full border-4 border-dashed border-sky-400 flex items-center justify-center p-4">
             <div 
               className="w-full h-full rounded-full bg-cover bg-center shadow-2xl relative"
               style={{
