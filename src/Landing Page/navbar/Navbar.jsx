@@ -8,6 +8,7 @@ const navLinks = [
   { label: "Zanzibar", path: "/zanzibar" },
   { label: "Accommodation", path: "/accommodation" },
   { label: "Tips", path: "/blog" },
+  { label: "Gallery", path: "/gallery" },
 ];
 
 export default function Navbar() {
@@ -108,7 +109,7 @@ export default function Navbar() {
       </div>
 
       {/* Mobile Dropdown */}
-      <div className={`md:hidden overflow-hidden transition-all duration-300 ease-in-out ${menuOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"} backdrop-blur-md bg-white/70 dark:bg-slate-900/70 border-t border-slate-200/50 dark:border-slate-800/50`}>
+      <div className={`md:hidden overflow-hidden transition-all duration-300 ease-in-out ${menuOpen ? "opacity-100" : "max-h-0 opacity-0"} backdrop-blur-md bg-white/70 dark:bg-slate-900/70 border-t border-slate-200/50 dark:border-slate-800/50`}>
         <div className="flex flex-col px-4 py-4 gap-1">
           {/* Mobile Navigation Links */}
           {navLinks.map(({ label, path }) => (

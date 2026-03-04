@@ -9,6 +9,7 @@ import PrivacyPage from './PrivacyPolicy/PrivacyPolicyPage';
 import RegisterPage from './Auth/Register/RegisterPage';
 import LoginPage from './Auth/Login/LoginPage';
 import ForgotPasswordPage from './Auth/ForgotPassword/ForgotPasswordPage';
+import GalleryPage from './Gallery/GalleryPage';
 
 function App() {
   return (
@@ -42,6 +43,12 @@ function App() {
           <>
           <Navbar />
           <PrivacyPage />
+          </>
+        } />
+        <Route path='/gallery' element={
+          <>
+          <Navbar />
+          <GalleryPage />
           </>
         } />
         

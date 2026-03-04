@@ -155,12 +155,14 @@ function SuccessMessage({ email }) {
             </p>
             <p className="text-slate-500 dark:text-slate-500 text-xs mt-4">
                 Didn't receive it? Check your spam folder or{' '}
-                <button
-                    onClick={() => window.location.reload()}
-                    className="text-sky-400 hover:underline"
-                >
-                    try again
-                </button>
+                <Link to='/forgot-password'>
+                    <button
+                        onClick={() => window.location.reload()}
+                        className="text-sky-400 hover:underline"
+                    >
+                        try again
+                    </button>
+                </Link>
             </p>
         </div>
     );
