@@ -6,7 +6,7 @@ const navLinks = [
   { label: "Packages", href: "/packages" },
   { label: "Hiking", href: "#hiking" },
   { label: "Zanzibar", href: "#zanzibar" },
-  { label: "Stays", href: "#accommodation" },
+  { label: "Accomodation", href: "/accommodation" },
   { label: "Tips", href: "#blog" },
 ];
 
@@ -36,13 +36,13 @@ export default function Navbar() {
           {/* Desktop Nav Links */}
           <div className="hidden md:flex items-center gap-8">
             {navLinks.map(({ label, href }) => (
-              <a
+              <Link
                 key={label}
                 href={href}
                 className="text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-sky-500 dark:hover:text-sky-400 transition-colors"
               >
                 {label}
-              </a>
+              </Link>
             ))}
           </div>
 
@@ -89,6 +89,14 @@ export default function Navbar() {
           >
             Book Now
           </button>
+          <Link to='/login'>
+          <button 
+            onClick={() => setMenuOpen(false)}
+            className="mt-2 border-2 border-sky-400 text-sky-400 px-6 py-3 rounded-xl font-bold text-sm hover:bg-sky-600 transition-all shadow-md hover:shadow-lg w-full text-center"
+          >
+            Sign In
+          </button>
+          </Link>
         </div>
       </div>
     </nav>

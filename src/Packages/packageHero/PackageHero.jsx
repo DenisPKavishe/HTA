@@ -12,7 +12,7 @@ export default function PackageHero() {
         />
       </div>
       
-      <div className="relative z-20 max-w-3xl">
+      <div className="relative z-20 max-w-3xl mt-20">
         <h1 className="text-white text-4xl md:text-6xl font-black leading-tight tracking-tight mb-4">
           Safari Packages & Pricing
         </h1>

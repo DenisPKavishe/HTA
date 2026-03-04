@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -17,8 +18,8 @@ const Footer = () => {
   ];
 
   const legalLinks = [
-    { name: "Privacy Policy", href: "#" },
-    { name: "Terms of Service", href: "#" }
+    { name: "Privacy Policy", href: "/privacy" },
+    { name: "Terms of Service", href: "/terms" }
   ];
 
   // Google Maps embed URL for Arusha, Tanzania
@@ -141,12 +142,12 @@ const Footer = () => {
             <div className="flex flex-wrap items-center justify-center gap-4 md:gap-6 order-1 md:order-2">
               {legalLinks.map((link, index) => (
                 <React.Fragment key={link.name}>
-                  <a 
-                    href={link.href}
+                  <Link 
+                    to={link.href}
                     className="text-gray-400 hover:text-sky-400 transition-colors text-sm whitespace-nowrap"
                   >
                     {link.name}
-                  </a>
+                  </Link>
                   {index < legalLinks.length - 1 && (
                     <span className="text-gray-600 text-sm hidden md:inline">•</span>
                   )}
