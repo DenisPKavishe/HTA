@@ -47,7 +47,7 @@ export default function Accommodation() {
                 </div>
               <h3 className="text-xl font-bold mb-3">{title}</h3>
               <p className="text-slate-500 mb-6">{description}</p>
-              <Link to="/accomodation">
+              <Link to="/accommodation">
               <button className="w-full bg-slate-900 dark:bg-primary text-white dark:text-slate-900 py-3 rounded-xl font-bold">
                 {label}
               </button>

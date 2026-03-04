@@ -10,6 +10,7 @@ import RegisterPage from './Auth/Register/RegisterPage';
 import LoginPage from './Auth/Login/LoginPage';
 import ForgotPasswordPage from './Auth/ForgotPassword/ForgotPasswordPage';
 import GalleryPage from './Gallery/GalleryPage';
+import NewPasswordPage from './Auth/NewPassword/NewPasswordPage';
 
 function App() {
   return (
@@ -55,6 +56,7 @@ function App() {
         <Route path="/register" element={<RegisterPage />} />
         <Route path="/login" element={<LoginPage />} />
         <Route path="/forgot-password" element={<ForgotPasswordPage />} />
+        <Route path="/new-password" element={<NewPasswordPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
     </BrowserRouter>
