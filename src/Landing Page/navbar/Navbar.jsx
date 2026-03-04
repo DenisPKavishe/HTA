@@ -72,14 +72,14 @@ export default function Navbar() {
       <div className={`md:hidden overflow-hidden transition-all duration-300 ease-in-out ${menuOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"} backdrop-blur-md bg-white/70 dark:bg-slate-900/70 border-t border-slate-200/50 dark:border-slate-800/50`}>
         <div className="flex flex-col px-4 py-4 gap-1">
           {navLinks.map(({ label, href }) => (
-            <a
+            <Link
               key={label}
               href={href}
               onClick={() => setMenuOpen(false)}
               className="text-sm font-semibold py-3 px-4 rounded-xl text-slate-700 dark:text-slate-200 hover:bg-sky-50 dark:hover:bg-sky-900/30 hover:text-sky-600 dark:hover:text-sky-400 transition-colors"
             >
               {label}
-            </a>
+            </Link>
           ))}
           
           {/* Mobile Book Now button - appears in dropdown */}
