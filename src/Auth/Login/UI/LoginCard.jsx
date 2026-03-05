@@ -78,7 +78,7 @@ export default function LoginCard() {
                             <label htmlFor="password" className="text-sm font-semibold text-slate-700 dark:text-slate-300">
                                 Password
                             </label>
-                            <Link to="/forgot-password" className="text-xs font-bold text-sky-400 hover:underline">
+                            <Link to="/forgotpassword" className="text-xs font-bold text-sky-400 hover:underline">
                                 Forgot Password?
                             </Link>
                         </div>
